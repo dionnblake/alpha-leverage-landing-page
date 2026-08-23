@@ -1,152 +1,132 @@
-# Alpha Leverage Website Redesign — Session Handoff
+# HANDOFF — Alpha Leverage Website Redesign
 
-**Date:** 2026-08-23  
-**Status:** Ready for New Session — Design Planning Complete, Build Phase Next
-
----
-
-## What Was Accomplished This Session
-
-### 1. Explored Existing Site
-- **Location:** `C:\Users\ALPHA\Desktop\VIBE CODING PROJECTS\Alpha Leverage website landing page`
-- **Current live site:** https://alphaleverage.alphastartsnow.com/
-- **Current tech stack:** HTML5, CSS3, GSAP (ScrollTrigger), GHL integration
-- **Current structure:**
-  - Navigation (Meet Amanda, ROI Calculator, Pricing, FAQ, Get Started)
-  - Hero section with CTA buttons ("Speak to Amanda", "Text with Amanda")
-  - Use case cards (Owner On Jobsite, After-Hours Demand, Overloaded Office)
-  - Demo section (The Miss → The Catch → The Close)
-  - ROI Calculator
-  - Pricing section
-  - FAQ section
-  - Contact/Callback form
-
-### 2. Reviewed Voice Agent Setup
-- **Agent name:** Amanda (internally called Clara in knowledgebase)
-- **Platform:** GHL (Go High Level)
-- **Integration:** `window.openGhlChatFromCTA()` for voice/chat
-- **Pricing model:**
-  - Voice agent only: $297/month
-  - Text agent only: $297/month
-  - Voice + text: $397/month
-  - Setup fee: $397
-
-### 3. User Vision Clarified
-- **Goal:** Create a BRAND NEW site that's:
-  - ✅ More professional & premium looking
-  - ✅ Interactive and lively (animations throughout)
-  - ✅ Modern design from scratch
-  - ✅ Keeps all existing sections (use cases, demo, pricing, FAQ, contact)
-  - ✅ Preserves Amanda/GHL voice agent functionality
-
-### 4. Also Built (Previous Session)
-- **Scroll-craft rebuild** ("The Leak" narrative for plumbers) — 15 tasks completed, 11 commits
-- **Location:** `C:\Users\ALPHA\Desktop\VIBE CODING PROJECTS\ALPHA LEVERAGE REBUILD 8222026\scroll-craft`
-- **Status:** Fully functional, live on `http://localhost:8000`
-- **Note:** This was a different approach (single-page scroll narrative) — user prefers the NEW site rebuild of the original site structure
+**Date:** August 23, 2026  
+**Status:** Ready for Build Phase
 
 ---
 
-## What Needs to Happen Next
+## Project Overview
 
-### Phase 1: Design & Build New Site (Priority)
-**Goal:** Create a modern, premium, animated version of the current site
+**Goal:** Create a brand new, modern, professional, interactive website for Alpha Leverage that:
+- Looks premium and polished
+- Features smooth animations throughout (scroll-driven, hover effects, transitions)
+- Integrates Amanda (GHL voice agent) for lead capture
+- Maintains all existing sections (use cases, demo, pricing, FAQ, contact)
+- Is fully responsive for mobile (jobsite plumbers)
+- Feels "alive" with engaging interactions
 
-**Tasks:**
-1. **New index.html** — Modern semantic HTML with all existing sections:
-   - Navigation (updated design)
-   - Hero (modern CTA flow to Amanda)
-   - Use case cards (animated on scroll)
-   - Demo section (enhanced interactive feel)
-   - ROI Calculator (interactive)
-   - Pricing cards (animated)
-   - FAQ (accordion with animations)
-   - Contact form (modern, validated)
-
-2. **Premium CSS** — Modern design system:
-   - Modern color palette (professional, not the current mesh bg)
-   - Typography refresh (keep Outfit + JetBrains Mono or upgrade)
-   - Spacing & layout (grid/flexbox)
-   - Animation utilities (fade-in, slide-in, scale, etc.)
-   - Dark/light mode support (optional but nice)
-   - Responsive breakpoints (mobile-first)
-
-3. **JavaScript with Animations** — Make it ALIVE:
-   - Scroll-driven animations (elements animate as you scroll)
-   - Hover interactions (cards lift, buttons scale, etc.)
-   - Section reveals (staggered entry animations)
-   - Parallax effects (optional depth layers)
-   - Smooth transitions throughout
-   - GSAP or vanilla JS (your choice)
-
-4. **Amanda Integration** — Preserve voice agent:
-   - Keep GHL voice chat button (prominent but not intrusive)
-   - Text chat option
-   - Callback fallback
-   - Make buttons part of the modern design aesthetic
-
-5. **Responsive & Testing:**
-   - Mobile-first design (plumbers check on jobsites)
-   - Test on desktop, tablet, mobile
-   - Cross-browser verify (Chrome, Firefox, Safari, Edge)
-   - Performance optimize (animations smooth 60fps)
+**User Request:** Build a better site that's more professional, interactive, and overall better looking.
 
 ---
 
-## Key Files & Decisions
+## Current Site Analysis
 
-### Current Site Structure
-- `index.html` — Main page (current live version)
-- `style.css` — Styling
-- `index_old.html` — Archive
-- Images: `hero.png`, `box1.png`, `box2.png`, `box3.png`, `growth.png`
+**Location:** `C:\Users\ALPHA\Desktop\VIBE CODING PROJECTS\Alpha Leverage website landing page`
 
-### Project Context
-- **Git branch:** master (up to date with origin)
-- **Deployment:** Hostinger (has backup zips available)
-- **No breaking changes allowed** — Amanda/GHL integration must remain
+**Current Architecture:**
+- index.html — Live site with Amanda (GHL) integration
+- style.css — Styling
+- Voice agent knowledge base: alpha-leverage-agent-knowledgebase.md
+- Uses GSAP (ScrollTrigger), Outfit + JetBrains Mono fonts
 
-### Design Guidance
-- Keep it professional (B2B SaaS, not flashy)
-- Animations should enhance UX, not distract
-- Modern = clean, generous whitespace, good typography
-- Interactive = responsive, smooth transitions, engaging but not over-engineered
-- Plumber audience = straightforward messaging, clear value
+**Current Sections:**
+1. Hero with CTA buttons ("Speak to Amanda", "Text with Amanda")
+2. Use Cases (3 cards: Owner On Jobsite, After-Hours, Overloaded Office)
+3. Demo Section (Speak to Amanda with visual walkthrough)
+4. ROI Calculator
+5. Pricing ($297-$397/month)
+6. FAQ
+7. Contact Section
 
----
-
-## Next Session Action Items
-
-1. **Create new modern index.html** with all sections
-2. **Write modern CSS** with animation utilities
-3. **Add JavaScript** for scroll-triggered animations & interactivity
-4. **Test locally** (start HTTP server on port 8000 or 8080)
-5. **Verify Amanda integration** works with new design
-6. **Responsive test** (desktop, tablet, mobile)
-7. **Deploy to live site** when ready
+**Amanda/GHL Integration:**
+- Voice chat: `window.openGhlChatFromCTA()`
+- Text chat integration
+- Qualification flow for plumbing businesses
 
 ---
 
-## Quick Reference
+## Design Brief
 
-- **Original site folder:** `C:\Users\ALPHA\Desktop\VIBE CODING PROJECTS\Alpha Leverage website landing page`
-- **Scroll-craft rebuild (archive):** `C:\Users\ALPHA\Desktop\VIBE CODING PROJECTS\ALPHA LEVERAGE REBUILD 8222026\scroll-craft`
-- **Live site:** https://alphaleverage.alphastartsnow.com/
-- **Amanda/GHL function:** `window.openGhlChatFromCTA()`
-- **Local test:** `python -m http.server 8000 --directory .`
+### Visual Requirements
+- Modern, premium aesthetic (not dated)
+- Clean typography hierarchy
+- Professional color palette
+- Generous spacing and visual breathing room
+- Premium feel throughout
+
+### Animation Requirements
+✅ Scroll-driven animations (fade-in, slide-in as sections enter)  
+✅ Smooth hover effects on cards/buttons  
+✅ Page load animations  
+✅ Parallax or depth effects (subtle)  
+✅ Smooth transitions between states  
+
+### Must-Have Sections
+1. Hero — Bold CTA to speak with Amanda
+2. Use Cases — 3 animated problem/solution cards
+3. Demo — Interactive showcase of Amanda
+4. ROI Calculator — Interactive value calculator
+5. Pricing — Clear pricing display
+6. FAQ — Common questions
+7. Contact — Final CTA
 
 ---
 
-## Notes for Next Agent
+## Implementation Plan
 
-This is a straightforward redesign project:
-- User wants a **completely fresh, modern design**
-- Keep all **existing functionality & sections**
-- Add **smooth animations throughout**
-- Preserve **Amanda/GHL voice agent integration**
-- Target: **Professional, interactive, lively feel**
+### Phase 1: Build (NEXT)
+- [ ] Create new index.html with modern structure
+- [ ] Build style.css with premium design + animations
+- [ ] Create script.js for scroll interactions
+- [ ] Integrate Amanda/GHL (voice and chat)
+- [ ] Test all sections
 
-No blockers. Ready to build. Start with HTML structure, then CSS design system, then JavaScript animations.
+### Phase 2: Polish
+- [ ] Mobile responsiveness (390px, 768px, 1280px)
+- [ ] Cross-browser testing
+- [ ] Performance optimization
+- [ ] Accessibility audit
 
-**Owner:** Blake (@illproducers@gmail.com)  
-**Project:** Alpha Leverage — New Modern Website Redesign
+### Phase 3: Deploy
+- [ ] Backup current site
+- [ ] Deploy new version
+- [ ] Test live at alphastartsnow.com
+
+---
+
+## Amanda/GHL Integration Details
+
+**Agent Name:** Amanda (externally), Clara (internally)  
+**Purpose:** Qualify plumbing businesses, capture leads  
+**Pricing:** $297 voice | $297 text | $397 both  
+**Integration:** Window function for opening chat
+
+**CTA Buttons Needed:**
+- Hero: "Speak to Amanda" + "Text with Amanda"
+- Demo: "Try Amanda Now"
+- Contact: "Book Demo" / "Get Started"
+
+---
+
+## Success Criteria
+
+✅ Modern, professional design  
+✅ Smooth animations throughout  
+✅ Amanda/GHL working perfectly  
+✅ All sections present + styled  
+✅ Mobile responsive  
+✅ Fast loading  
+✅ Accessible (WCAG AA)
+
+---
+
+## Reference Notes
+
+- Current site uploaded to git in this folder
+- Scroll-craft project (separate folder) has animation patterns to reference
+- Follow CLAUDE.md project guidelines
+- Keep Amanda integration as top priority
+
+---
+
+**Ready to build. All context available. 🚀**
