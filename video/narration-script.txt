@@ -1,0 +1,17 @@
+s1 rms This is Alpha Leverage, an A I receptionist for plumbing companies. Here is a walkthrough of the site, then a conversation with Amanda, the voice agent.
+s2 rms Plumbers miss calls while they are under a sink or on a roof. The hero names that problem and offers two ways to try the product. Speak to Amanda, or text with Amanda.
+s3 rms Three use cases follow. The owner on a job site, after hours demand, and the overloaded office. Each shows the problem, what Amanda did, and the result.
+s4 rms The demo section lets visitors talk to Amanda by voice, or request a demo. The voice buttons are wired to a Vapi voice assistant.
+s5 rms The R O I calculator turns missed calls, close rate, and job value into monthly revenue at risk.
+s6 rms Pricing. A three hundred ninety seven dollar setup fee. Voice or text is two hundred ninety seven a month. Both is three hundred ninety seven.
+s7 rms Now a conversation with Amanda. This is a dramatization. Her lines come from her written knowledge base. The owner's lines are written for this demo. It is not a live call recording.
+c1 slt Hey, this is Amanda with Alpha Leverage. I can show you how our A I voice and text agents help plumbing companies capture missed calls and qualify more leads. Are you running a plumbing company now?
+c2 awb Yeah, I run six trucks. We miss a lot of calls when the guys are on jobs.
+c3 slt Got it. How are you following up with missed calls today?
+c4 awb Mostly callbacks at night, when I get a chance.
+c5 slt That sounds like missed call follow up is the main issue. For a plumbing company, the voice agent is usually the first place to start if calls are slipping through.
+c6 awb What does it cost?
+c7 slt Setup is three hundred ninety seven dollars. A voice agent is two hundred ninety seven dollars per month. A text agent is the same. Voice and text together is three hundred ninety seven dollars per month.
+c8 awb Okay, let's set up a demo.
+c9 slt Sounds like this may be worth a quick demo. I can help get that scheduled. What time zone are you in, and what are a couple windows that usually work for you?
+s8 rms That is the project. A landing page, a Vapi voice agent, and a written qualification flow. Try Amanda at the live site.
